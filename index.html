@@ -1,0 +1,1119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Masjid Al Bana | Persis Babakan Ciparay</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:#f5f7f6;
+    color:#0f172a;
+}
+
+.glass{
+    background:rgba(255,255,255,.72);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.6);
+}
+
+.hero-blur{
+    position:absolute;
+    border-radius:9999px;
+    filter:blur(120px);
+    opacity:.18;
+}
+
+.card-hover{
+    transition:.35s ease;
+}
+
+.card-hover:hover{
+    transform:translateY(-6px);
+}
+
+.section-title{
+    font-size:clamp(2rem,4vw,3.2rem);
+    font-weight:900;
+    line-height:1;
+}
+
+.nav-link{
+    position:relative;
+}
+
+.nav-link:after{
+    content:'';
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:0%;
+    height:2px;
+    background:#047857;
+    transition:.3s;
+}
+
+.nav-link:hover:after{
+    width:100%;
+}
+
+</style>
+</head>
+
+<body
+x-data="{mobile:false}"
+class="overflow-x-hidden">
+
+<!-- BACKGROUND -->
+
+<div class="hero-blur bg-emerald-500 w-80 h-80 top-0 left-0"></div>
+<div class="hero-blur bg-teal-500 w-96 h-96 bottom-0 right-0"></div>
+
+<!-- NAVBAR -->
+
+<nav
+class="fixed top-4 left-1/2 -translate-x-1/2
+w-[95%] max-w-7xl
+glass
+rounded-full
+z-50 shadow-lg">
+
+<div class="px-6">
+
+<div class="h-20 flex items-center justify-between">
+
+<div class="flex items-center gap-4">
+
+<img
+src="https://i.imgur.com/fVHiZw6.png"
+class="h-12">
+
+<div>
+
+<h1 class="font-black text-lg leading-none">
+MASJID AL BANA
+</h1>
+
+<p class="text-xs tracking-widest uppercase text-slate-500">
+Persis Babakan Ciparay
+</p>
+
+</div>
+
+</div>
+
+<div class="hidden md:flex items-center gap-10 font-medium">
+
+<a href="#home" class="nav-link">
+Beranda
+</a>
+
+<a href="#shalat" class="nav-link">
+Shalat
+</a>
+
+<a href="#kegiatan" class="nav-link">
+Kegiatan
+</a>
+
+<a href="#program" class="nav-link">
+Program
+</a>
+
+<a href="#pengurus" class="nav-link">
+Pengurus
+</a>
+
+<a href="#lokasi" class="nav-link">
+Lokasi
+</a>
+
+</div>
+
+<button
+@click="mobile=!mobile"
+class="md:hidden">
+
+<svg xmlns="http://www.w3.org/2000/svg"
+fill="none"
+viewBox="0 0 24 24"
+stroke-width="2"
+stroke="currentColor"
+class="w-7 h-7">
+
+<path stroke-linecap="round"
+stroke-linejoin="round"
+d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/>
+
+</svg>
+
+</button>
+
+</div>
+
+<div
+x-show="mobile"
+x-transition
+class="md:hidden pb-6">
+
+<div class="flex flex-col gap-4">
+
+<a href="#home">Beranda</a>
+<a href="#shalat">Jadwal Shalat</a>
+<a href="#kegiatan">Kegiatan</a>
+<a href="#program">Program</a>
+<a href="#pengurus">Pengurus</a>
+<a href="#lokasi">Lokasi</a>
+
+</div>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- HERO -->
+
+<section
+id="home"
+class="relative pt-36 pb-20">
+
+<div class="max-w-7xl mx-auto px-6">
+
+<div class="grid lg:grid-cols-2 gap-14 items-center">
+
+<!-- LEFT -->
+
+<div>
+
+<div
+class="inline-flex items-center gap-2
+bg-emerald-100
+text-emerald-700
+font-semibold
+px-5 py-2
+rounded-full">
+
+● Pusat Dakwah & Pendidikan Islam
+
+</div>
+
+<h1
+class="mt-8 text-5xl md:text-7xl font-black leading-none">
+
+MASJID
+<br>
+AL BANA
+
+</h1>
+
+<p
+class="mt-8 text-lg text-slate-600 leading-relaxed max-w-xl">
+
+Masjid Al Bana merupakan pusat kegiatan dakwah,
+pendidikan, pembinaan umat dan penguatan ukhuwah Islamiyah
+di bawah naungan Persatuan Islam Babakan Ciparay.
+
+</p>
+
+<div class="flex flex-wrap gap-4 mt-10">
+
+<a
+href="https://wa.me/6289510754207"
+class="bg-emerald-700 hover:bg-emerald-800
+text-white font-semibold
+px-8 py-4 rounded-full">
+
+Hubungi Kami
+
+</a>
+
+<a
+href="#kegiatan"
+class="bg-white border
+px-8 py-4 rounded-full">
+
+Lihat Kegiatan
+
+</a>
+
+</div>
+
+</div>
+
+<!-- RIGHT -->
+
+<div class="relative">
+
+<div
+class="glass rounded-[40px]
+p-10 shadow-xl">
+
+<div class="grid grid-cols-2 gap-5">
+
+<div class="bg-white rounded-3xl p-6">
+<div class="text-4xl font-black text-emerald-700">5+</div>
+<div class="text-slate-500">Program Rutin</div>
+</div>
+
+<div class="bg-white rounded-3xl p-6">
+<div class="text-4xl font-black text-emerald-700">2025</div>
+<div class="text-slate-500">Periode DKM</div>
+</div>
+
+<div class="bg-white rounded-3xl p-6 col-span-2">
+<div class="text-sm uppercase tracking-widest text-slate-400">
+Ketua DKM
+</div>
+
+<div class="text-2xl font-bold mt-2">
+Ust. Dede Ahmad
+</div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- QUICK ACTIONS -->
+
+<section class="pb-20">
+
+<div class="max-w-7xl mx-auto px-6">
+
+<div class="grid grid-cols-2 md:grid-cols-4 gap-5">
+
+<a href="#shalat"
+class="glass rounded-[28px] p-6 card-hover">
+
+<div class="text-3xl">🕌</div>
+<h3 class="font-bold mt-3">
+Jadwal Shalat
+</h3>
+
+</a>
+
+<a href="#kegiatan"
+class="glass rounded-[28px] p-6 card-hover">
+
+<div class="text-3xl">📖</div>
+<h3 class="font-bold mt-3">
+Kajian
+</h3>
+
+</a>
+
+<a href="#pengurus"
+class="glass rounded-[28px] p-6 card-hover">
+
+<div class="text-3xl">👥</div>
+<h3 class="font-bold mt-3">
+Kepengurusan
+</h3>
+
+</a>
+
+<a href="#lokasi"
+class="glass rounded-[28px] p-6 card-hover">
+
+<div class="text-3xl">📍</div>
+<h3 class="font-bold mt-3">
+Lokasi
+</h3>
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- JADWAL SHALAT -->
+
+<section
+id="shalat"
+class="py-20">
+
+<div class="max-w-7xl mx-auto px-6">
+
+<div class="mb-12">
+
+<p class="uppercase tracking-[4px] text-emerald-700 font-bold text-sm">
+IBADAH HARIAN
+</p>
+
+<h2 class="section-title mt-3">
+Jadwal Shalat
+</h2>
+
+<p class="text-slate-500 mt-4 max-w-2xl">
+Jadwal dapat disesuaikan dengan data resmi Kementerian Agama atau jadwal lokal DKM.
+</p>
+
+</div>
+
+<div class="grid grid-cols-2 lg:grid-cols-5 gap-5">
+
+<div class="glass rounded-[32px] p-6 text-center card-hover">
+<div class="text-sm uppercase text-slate-400">Subuh</div>
+<div class="text-4xl font-black mt-3">04:42</div>
+</div>
+
+<div class="glass rounded-[32px] p-6 text-center card-hover">
+<div class="text-sm uppercase text-slate-400">Dzuhur</div>
+<div class="text-4xl font-black mt-3">11:57</div>
+</div>
+
+<div class="glass rounded-[32px] p-6 text-center card-hover">
+<div class="text-sm uppercase text-slate-400">Ashar</div>
+<div class="text-4xl font-black mt-3">15:18</div>
+</div>
+
+<div class="glass rounded-[32px] p-6 text-center card-hover">
+<div class="text-sm uppercase text-slate-400">Maghrib</div>
+<div class="text-4xl font-black mt-3">17:49</div>
+</div>
+
+<div class="glass rounded-[32px] p-6 text-center card-hover">
+<div class="text-sm uppercase text-slate-400">Isya</div>
+<div class="text-4xl font-black mt-3">18:59</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- KEGIATAN -->
+
+<section
+id="kegiatan"
+class="py-20">
+
+<div class="max-w-7xl mx-auto px-6">
+
+<div class="mb-12">
+
+<p class="uppercase tracking-[4px] text-emerald-700 font-bold text-sm">
+PEMBINAAN UMAT
+</p>
+
+<h2 class="section-title mt-3">
+Kegiatan Rutin
+</h2>
+
+</div>
+
+<div
+x-data="{open:1}"
+class="space-y-5">
+
+<!-- ITEM -->
+
+<div class="glass rounded-[32px] overflow-hidden">
+
+<button
+@click="open=open===1?0:1"
+class="w-full p-8 flex justify-between items-center text-left">
+
+<div>
+
+<h3 class="font-bold text-xl">
+Tadarus Ikhwan
+</h3>
+
+<p class="text-slate-500 mt-1">
+Setiap hari bada Subuh
+</p>
+
+</div>
+
+<div class="text-2xl font-bold">
++
+</div>
+
+</button>
+
+<div
+x-show="open===1"
+x-transition
+class="px-8 pb-8 text-slate-600">
+
+Kegiatan membaca, murojaah, dan tadabbur Al-Qur'an bersama jamaah ikhwan.
+
+</div>
+
+</div>
+
+<!-- ITEM -->
+
+<div class="glass rounded-[32px] overflow-hidden">
+
+<button
+@click="open=open===2?0:2"
+class="w-full p-8 flex justify-between items-center text-left">
+
+<div>
+
+<h3 class="font-bold text-xl">
+Kantin Malam (Kajian)
+</h3>
+
+<p class="text-slate-500 mt-1">
+Jumat • 19.30 WIB
+</p>
+
+</div>
+
+<div class="text-2xl font-bold">
++
+</div>
+
+</button>
+
+<div
+x-show="open===2"
+x-transition
+class="px-8 pb-8 text-slate-600">
+
+Kajian tematik untuk jamaah umum dengan pembahasan aqidah, ibadah dan akhlak.
+
+</div>
+
+</div>
+
+<!-- ITEM -->
+
+<div class="glass rounded-[32px] overflow-hidden">
+
+<button
+@click="open=open===3?0:3"
+class="w-full p-8 flex justify-between items-center text-left">
+
+<div>
+
+<h3 class="font-bold text-xl">
+Bahasa Arab
+</h3>
+
+<p class="text-slate-500 mt-1">
+Kamis • Bada Isya
+</p>
+
+</div>
+
+<div class="text-2xl font-bold">
++
+</div>
+
+</button>
+
+<div
+x-show="open===3"
+x-transition
+class="px-8 pb-8 text-slate-600">
+
+Pembelajaran bahasa Arab dasar hingga menengah bersama Ust. Dr. Asep Saepul Hidayat.
+
+</div>
+
+</div>
+
+<!-- ITEM -->
+
+<div class="glass rounded-[32px] overflow-hidden">
+
+<button
+@click="open=open===4?0:4"
+class="w-full p-8 flex justify-between items-center text-left">
+
+<div>
+
+<h3 class="font-bold text-xl">
+Tadarus Akhwat
+</h3>
+
+<p class="text-slate-500 mt-1">
+Rabu • Bada Ashar
+</p>
+
+</div>
+
+<div class="text-2xl font-bold">
++
+</div>
+
+</button>
+
+<div
+x-show="open===4"
+x-transition
+class="px-8 pb-8 text-slate-600">
+
+Program khusus muslimah untuk meningkatkan kualitas bacaan dan pemahaman Al-Qur'an.
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PROGRAM -->
+
+<section
+id="program"
+class="py-20">
+
+<div class="max-w-7xl mx-auto px-6">
+
+<div class="mb-12">
+
+<p class="uppercase tracking-[4px] text-emerald-700 font-bold text-sm">
+PROGRAM UNGGULAN
+</p>
+
+<h2 class="section-title mt-3">
+Pembinaan & Dakwah
+</h2>
+
+</div>
+
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+<div class="glass rounded-[36px] p-8 card-hover">
+
+<div class="text-4xl">📖</div>
+
+<h3 class="font-bold text-xl mt-5">
+Tahsin Al-Qur'an
+</h3>
+
+<p class="text-slate-600 mt-3">
+Perbaikan bacaan Al-Qur'an sesuai kaidah tajwid.
+</p>
+
+</div>
+
+<div class="glass rounded-[36px] p-8 card-hover">
+
+<div class="text-4xl">🎓</div>
+
+<h3 class="font-bold text-xl mt-5">
+Kajian Islam
+</h3>
+
+<p class="text-slate-600 mt-3">
+Kajian rutin pekanan untuk seluruh jamaah.
+</p>
+
+</div>
+
+<div class="glass rounded-[36px] p-8 card-hover">
+
+<div class="text-4xl">🕌</div>
+
+<h3 class="font-bold text-xl mt-5">
+Pembinaan Jamaah
+</h3>
+
+<p class="text-slate-600 mt-3">
+Program pembinaan berkelanjutan untuk masyarakat sekitar.
+</p>
+
+</div>
+
+<div class="glass rounded-[36px] p-8 card-hover">
+
+<div class="text-4xl">🌙</div>
+
+<h3 class="font-bold text-xl mt-5">
+Tadarus Harian
+</h3>
+
+<p class="text-slate-600 mt-3">
+Membiasakan interaksi harian bersama Al-Qur'an.
+</p>
+
+</div>
+
+<div class="glass rounded-[36px] p-8 card-hover">
+
+<div class="text-4xl">📚</div>
+
+<h3 class="font-bold text-xl mt-5">
+Bahasa Arab
+</h3>
+
+<p class="text-slate-600 mt-3">
+Mengenal bahasa Al-Qur'an secara bertahap dan terstruktur.
+</p>
+
+</div>
+
+<div class="glass rounded-[36px] p-8 card-hover">
+
+<div class="text-4xl">🤝</div>
+
+<h3 class="font-bold text-xl mt-5">
+Ukhuwah Islamiyah
+</h3>
+
+<p class="text-slate-600 mt-3">
+Menguatkan hubungan antar jamaah dan masyarakat.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- QUOTE -->
+
+<section class="py-10">
+
+<div class="max-w-7xl mx-auto px-6">
+
+<div
+class="relative overflow-hidden
+bg-gradient-to-r
+from-emerald-700
+to-teal-700
+rounded-[40px]
+p-10 md:p-14
+text-white">
+
+<div class="absolute right-0 top-0 opacity-10 text-[180px] font-black leading-none">
+“
+</div>
+
+<p class="uppercase tracking-[4px] text-emerald-100 text-sm font-bold">
+PENGINGAT
+</p>
+
+<h2 class="text-2xl md:text-4xl font-black mt-4 max-w-4xl leading-tight">
+"Sebaik-baik manusia adalah yang paling bermanfaat bagi manusia lainnya."
+</h2>
+
+<p class="mt-5 text-emerald-100 font-medium">
+HR. Ahmad
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PENGURUS -->
+
+<section
+id="pengurus"
+class="py-20">
+
+<div class="max-w-7xl mx-auto px-6">
+
+<div class="mb-12">
+
+<p class="uppercase tracking-[4px] text-emerald-700 font-bold text-sm">
+KEPENGURUSAN
+</p>
+
+<h2 class="section-title mt-3">
+DKM Al Bana
+</h2>
+
+<p class="text-slate-500 mt-4">
+Periode 2025 – 2030
+</p>
+
+</div>
+
+<div class="grid md:grid-cols-3 gap-8">
+
+<!-- Ketua -->
+
+<div class="glass rounded-[36px] p-8 card-hover">
+
+<div
+class="w-16 h-16 rounded-2xl
+bg-emerald-100
+flex items-center justify-center
+text-2xl">
+
+👳
+
+</div>
+
+<div class="mt-6 text-sm uppercase tracking-widest text-slate-400">
+Ketua
+</div>
+
+<h3 class="font-bold text-2xl mt-2">
+Ust. Dede Ahmad
+</h3>
+
+<p class="mt-4 text-slate-600">
+Memimpin arah kebijakan dan pengembangan kegiatan dakwah Masjid Al Bana.
+</p>
+
+</div>
+
+<!-- Sekretaris -->
+
+<div class="glass rounded-[36px] p-8 card-hover">
+
+<div
+class="w-16 h-16 rounded-2xl
+bg-blue-100
+flex items-center justify-center
+text-2xl">
+
+📝
+
+</div>
+
+<div class="mt-6 text-sm uppercase tracking-widest text-slate-400">
+Sekretaris
+</div>
+
+<h3 class="font-bold text-2xl mt-2">
+Ust. Ihsan Solihin
+</h3>
+
+<p class="mt-4 text-slate-600">
+Mengelola administrasi, dokumentasi dan koordinasi kegiatan organisasi.
+</p>
+
+</div>
+
+<!-- Bendahara -->
+
+<div class="glass rounded-[36px] p-8 card-hover">
+
+<div
+class="w-16 h-16 rounded-2xl
+bg-amber-100
+flex items-center justify-center
+text-2xl">
+
+📊
+
+</div>
+
+<div class="mt-6 text-sm uppercase tracking-widest text-slate-400">
+Bendahara
+</div>
+
+<h3 class="font-bold text-2xl mt-2">
+Ust. Cep Alwi
+</h3>
+
+<p class="mt-4 text-slate-600">
+Mengelola kebutuhan operasional dan administrasi keuangan masjid.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- LOKASI -->
+
+<section
+id="lokasi"
+class="py-20">
+
+<div class="max-w-7xl mx-auto px-6">
+
+<div class="mb-12">
+
+<p class="uppercase tracking-[4px] text-emerald-700 font-bold text-sm">
+LOKASI
+</p>
+
+<h2 class="section-title mt-3">
+Kunjungi Masjid Al Bana
+</h2>
+
+</div>
+
+<div class="grid lg:grid-cols-5 gap-8">
+
+<!-- INFO -->
+
+<div class="lg:col-span-2">
+
+<div class="glass rounded-[36px] p-8 h-full">
+
+<h3 class="font-bold text-2xl">
+Masjid Al Bana
+</h3>
+
+<p class="text-slate-600 mt-4 leading-relaxed">
+
+Persatuan Islam Babakan Ciparay
+<br>
+Kota Bandung
+<br>
+Jawa Barat
+
+</p>
+
+<div class="space-y-4 mt-8">
+
+<a
+href="https://wa.me/6289510754207"
+target="_blank"
+class="flex items-center gap-3 font-medium">
+
+<span class="text-xl">📱</span>
+<span>WhatsApp DKM</span>
+
+</a>
+
+<a
+href="https://share.google/VZie9fN6cfOZrcv2V"
+target="_blank"
+class="flex items-center gap-3 font-medium">
+
+<span class="text-xl">📍</span>
+<span>Buka Google Maps</span>
+
+</a>
+
+</div>
+
+<div
+class="mt-8 rounded-3xl
+bg-emerald-50
+p-5">
+
+<div class="font-semibold text-emerald-700">
+Jam Operasional
+</div>
+
+<div class="text-slate-600 mt-2">
+Setiap Hari
+<br>
+04.00 WIB – 21.00 WIB
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- MAP -->
+
+<div class="lg:col-span-3">
+
+<div class="glass rounded-[36px] p-3 overflow-hidden">
+
+<iframe
+src="https://maps.google.com/maps?q=Babakan%20Ciparay%20Bandung&t=&z=15&ie=UTF8&iwloc=&output=embed"
+class="w-full h-[500px] rounded-[28px]"
+loading="lazy"
+allowfullscreen>
+</iframe>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CTA -->
+
+<section class="pb-20">
+
+<div class="max-w-7xl mx-auto px-6">
+
+<div
+class="bg-white
+rounded-[40px]
+shadow-xl
+p-10 md:p-14">
+
+<div class="grid md:grid-cols-2 gap-8 items-center">
+
+<div>
+
+<p class="uppercase tracking-[4px] text-emerald-700 font-bold text-sm">
+BERSAMA MEMAKMURKAN MASJID
+</p>
+
+<h2 class="text-4xl font-black mt-4">
+Mari Bergabung Dalam Kegiatan Al Bana
+</h2>
+
+<p class="text-slate-600 mt-5">
+Ikuti kajian, tadarus, pembinaan dan berbagai kegiatan dakwah bersama jamaah Masjid Al Bana.
+</p>
+
+</div>
+
+<div class="md:text-right">
+
+<a
+href="https://wa.me/6289510754207"
+class="inline-flex items-center gap-3
+bg-emerald-700
+hover:bg-emerald-800
+text-white
+font-semibold
+px-8 py-4
+rounded-full">
+
+Hubungi DKM
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer
+class="bg-slate-900 text-white">
+
+<div class="max-w-7xl mx-auto px-6 py-16">
+
+<div class="grid md:grid-cols-3 gap-10">
+
+<div>
+
+<div class="flex items-center gap-4">
+
+<img
+src="https://i.imgur.com/fVHiZw6.png"
+class="h-12">
+
+<div>
+
+<div class="font-black text-lg">
+MASJID AL BANA
+</div>
+
+<div class="text-slate-400 text-sm">
+Persis Babakan Ciparay
+</div>
+
+</div>
+
+</div>
+
+<p class="text-slate-400 mt-5 leading-relaxed">
+Pusat dakwah, pendidikan dan pembinaan umat Islam di lingkungan Persatuan Islam Babakan Ciparay.
+</p>
+
+</div>
+
+<div>
+
+<h3 class="font-bold text-lg">
+Menu
+</h3>
+
+<div class="mt-5 space-y-3 text-slate-400">
+
+<div><a href="#home">Beranda</a></div>
+<div><a href="#shalat">Jadwal Shalat</a></div>
+<div><a href="#kegiatan">Kegiatan</a></div>
+<div><a href="#program">Program</a></div>
+
+</div>
+
+</div>
+
+<div>
+
+<h3 class="font-bold text-lg">
+Kontak
+</h3>
+
+<div class="mt-5 space-y-3 text-slate-400">
+
+<div>WhatsApp DKM</div>
+<div>+62 895-1075-4207</div>
+<div>Kota Bandung</div>
+
+</div>
+
+</div>
+
+</div>
+
+<hr class="border-slate-800 my-10">
+
+<div
+class="flex flex-col md:flex-row
+justify-between
+items-center
+gap-4
+text-slate-500">
+
+<div>
+© 2026 DKM Masjid Al Bana
+</div>
+
+<div>
+Persis Babakan Ciparay • Kota Bandung
+</div>
+
+</div>
+
+</div>
+
+</footer>
+
+</body>
+</html>
